@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login | Athens Global Prime Tour and Travels</title>
+  <meta name="description" content="Log in or create an account.">
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="login">
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Athens Global Prime Tour and Travels</a>
+      <nav class="nav" aria-label="Main">
+        <a href="destinations.html">Destinations</a>
+        
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="login.html" data-auth-link>Login</a>
+        <a href="contact.html" class="btn btn-accent btn-sm">Plan my trip</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Home</a> / Login</p>
+        <h1>Welcome back</h1>
+        <p class="lead">Log in or create an account to keep track of your trip enquiries.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="notice" id="setup-notice" hidden>
+          <h2>Login is not switched on yet</h2>
+          <p>Follow <code>SETUP-LOGIN.md</code> to connect your free Firebase project, then paste your settings into <code>js/firebase-config.js</code>.</p>
+        </div>
+
+        <div class="auth-card" data-needs-auth>
+          <div class="tabs" role="tablist">
+            <button type="button" role="tab" data-tab="login" aria-selected="true">Log in</button>
+            <button type="button" role="tab" data-tab="signup" aria-selected="false">Create account</button>
+          </div>
+
+          <form id="login-form" data-panel="login">
+            <div class="field">
+              <label for="l-email">Email</label>
+              <input id="l-email" type="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="l-pass">Password</label>
+              <input id="l-pass" type="password" autocomplete="current-password" required>
+            </div>
+            <button type="submit" class="btn btn-accent form-btn">Log in</button>
+            <button type="button" id="forgot" class="link-btn">Forgot password?</button>
+          </form>
+
+          <form id="signup-form" data-panel="signup" hidden>
+            <div class="field">
+              <label for="s-name">Full name</label>
+              <input id="s-name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="s-email">Email</label>
+              <input id="s-email" type="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="s-pass">Password (at least 6 characters)</label>
+              <input id="s-pass" type="password" autocomplete="new-password" minlength="6" required>
+            </div>
+            <div class="field">
+              <label for="s-pass2">Confirm password</label>
+              <input id="s-pass2" type="password" autocomplete="new-password" minlength="6" required>
+            </div>
+            <button type="submit" class="btn btn-accent form-btn">Create my account</button>
+          </form>
+
+          <p id="auth-msg" class="form-status" role="status"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="brand">Athens Global Prime Tour and Travels</span>
+          <p>We serve to satisfy Our customers. Registered in Uganda, URSB No. 80048145683755.</p>
+        </div>
+        <div class="footer-col">
+          <span class="footer-title">Explore</span>
+          <a href="destinations.html">Destinations</a>
+          
+          <a href="index.html#reviews">Reviews</a>
+        </div>
+        <div class="footer-col">
+          <span class="footer-title">Company</span>
+          <a href="about.html">About us</a>
+          <a href="contact.html#faq">FAQ</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col wide">
+          <span class="footer-title">Contact</span>
+          <span><a href="mailto:athensglobaltourandtravels@gmail.com">athensglobaltourandtravels@gmail.com</a></span>
+          <span><a href="tel:+256768913348">+256 768 913 348</a></span>
+          <span>KAMPALA</span>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="year">2026</span> Athens Global Prime Tour and Travels. All rights reserved.</span>
+        <span class="footer-legal"><a href="policies.html#privacy">Privacy</a><a href="policies.html#terms">Terms</a><a href="policies.html#cancellation">Cancellation policy</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script type="module" src="js/auth.js"></script>
+</body>
+</html>

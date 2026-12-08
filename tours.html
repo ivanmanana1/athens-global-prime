@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tours | Athens Global Prime Tour and Travels</title>
+  <meta name="description" content="[Describe your tour packages, in about 150 characters.]">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Athens Global Prime Tour and Travels</a>
+      <nav class="nav" aria-label="Main">
+        <a href="destinations.html">Destinations</a>
+        <a href="tours.html" aria-current="page">Tours</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" data-auth-link>Login</a>
+        <a href="contact.html" class="btn btn-accent btn-sm">Plan my trip</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header has-bg" style="background-image:linear-gradient(rgba(18,55,42,0.88),rgba(18,55,42,0.74)),url('images/elephants-herd.jpg')">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">Home</a> / Tours</p>
+        <h1>Tours and packages</h1>
+        <p class="lead">Each trip is planned with you around your dates, pace and budget, and we send a clear quote listing what is included before you pay anything.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Filters work on the data-dest and data-type values of each card below -->
+        <div class="filters">
+          <div class="field">
+            <label for="filter-dest">Destination</label>
+            <select id="filter-dest" data-filter="dest">
+              <option value="all">All destinations</option>
+              <option value="d1">Destination 1</option>
+              <option value="d2">Destination 2</option>
+              <option value="d3">Destination 3</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="filter-type">Tour type</label>
+            <select id="filter-type" data-filter="type">
+              <option value="all">All types</option>
+              <option value="a"> Group tour</option>
+              <option value="b"> Private tour</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid grid-3" id="tour-grid">
+          <article class="tour" data-dest="d1" data-type="a">
+            <div class="photo tour-photo t1" role="img" aria-label="Gold monkey" style="background-image:url('images/Gold.jpg');background-position:center"><span class="badge">BEST SELLER</span></div>
+            <div class="tour-body">
+              <p class="meta"> 4 DAYS &middot; Mgahinga Gorilla National Park, Kisoro &middot; Group No. 50 </p>
+              <h3> Gold Monkey Tracking Package.  </h3>
+              <p class="muted"> Attractions: Monkey tracking, Antelopes and nature walks.</p>
+              <div class="tour-foot">
+                <!--<span class="price">From <strong>[PRICE]</strong></span>-->
+                <a href="contact.html" class="btn btn-dark btn-sm">Enquire</a>
+              </div>
+            </div>
+          </article>
+          <article class="tour" data-dest="d2" data-type="a">
+            <div class="photo tour-photo t2" role="img" aria-label="A giraffe among trees on the savannah" style="background-image:url('images/kidepo.jpg');background-position:center"></div>
+            <div class="tour-body">
+              <p class="meta"> 4 DAYS &middot; Kidepo Valley National Park, Uganda.  &middot; Group No. 50 </p>
+              <h3> Kidepo Wildlife Experience. </h3>
+              <p class="muted"> Attractions: Zebras, Antelopes, Savannah Landscape. </p>
+              <div class="tour-foot">
+                <!--<span class="price">From <strong>[PRICE]</strong></span>-->
+                <a href="contact.html" class="btn btn-dark btn-sm">Enquire</a>
+              </div>
+            </div>
+          </article>
+          <article class="tour" data-dest="d3" data-type="b">
+            <div class="photo tour-photo t3" role="img" aria-label="Murchison falls" style="background-image:url('images/Murchison.jpg');background-position:center"></div>
+            <div class="tour-body">
+              <p class="meta"> 3 DAYS &middot; Murchison Falls &middot; Group No. 60 </p>
+              <h3> Murchison Falls Wildlife Safari. </h3>
+              <p class="muted"> Attractions: Murchison Falls, Nile boat cruise and Wildlife game drive. </p>
+              <div class="tour-foot">
+                <!--<span class="price">From <strong>[PRICE]</strong></span>-->
+                <a href="contact.html" class="btn btn-dark btn-sm">Enquire</a>
+              </div>
+            </div>
+          </article>
+          <article class="tour" data-dest="d1" data-type="b">
+            <div class="photo tour-photo t2" role="img" aria-label="Guest cottages on a green hillside" style="background-image:url('images/gorilla.jpg');background-position:center"></div>
+            <div class="tour-body">
+              <p class="meta"> 5 DAYS &middot; Bwindi Impenetrable National Park. &middot; Group No. 50 </p>
+              <h3> Mountain Gorilla Trekking Safari</h3>
+              <p class="muted">Attraction: Gorilla trecking, nature walk and game drive. </p>
+              <div class="tour-foot">
+                <!---<span class="price"> <strong></strong></span>-->
+                <a href="contact.html" class="btn btn-dark btn-sm">Enquire</a>
+              </div>
+            </div>
+          </article>
+          <article class="tour" data-dest="d2" data-type="b">
+            <div class="photo tour-photo t3" role="img" aria-label="group of zebra" style="background-image:url('images/zebra.jpg');background-position:center 55%"></div>
+            <div class="tour-body">
+              <p class="meta"> 4 DAYS &middot; Kaabong &middot; Group No. 60 </p>
+              <h3>Kidepo Wilderness Safari</h3>
+              <p class="muted">Attraction: Wildlife, Savannah Landscape and Cultural Experience. </p>
+              <div class="tour-foot">
+                <!--<span class="price">From <strong>[PRICE]</strong></span>-->
+                <a href="contact.html" class="btn btn-dark btn-sm">Enquire</a>
+              </div>
+            </div>
+          </article>
+          <article class="tour" data-dest="d3" data-type="a">
+            <div class="photo tour-photo t1" role="img" aria-label="Elphants" style="background-image:url('images/Elphant\ b.jpg');background-position:center 60%"></div>
+            <div class="tour-body">
+              <p class="meta"> 5 DAYS &middot; Kasese, Rubirizi &middot; Group No.50 </p>
+              <h3> Queen Elizabeth Wildlife Safari </h3>
+              <p class="muted"> Attractions: Kazinga Channel, Tree-climbing lions in Ishasha and Game drives. </p>
+              <div class="tour-foot">
+                <!--<span class="price">From <strong>[PRICE]</strong></span>-->
+                <a href="contact.html" class="btn btn-dark btn-sm">Enquire</a>
+              </div>
+            </div>
+          </article>
+          <article class="tour" data-dest="d2" data-type="a">
+            <div class="photo tour-photo t2" role="img" aria-label="mabira" style="background-image:url('images/mabira.jpg');background-position:center"></div>
+            <div class="tour-body">
+              <p class="meta"> 4 DAYS &middot; Mabira Forest, Buikwe District  &middot; Group No. 50 </p>
+              <h3> Mabira Forest Adventure Safari. </h3>
+              <p class="muted"> Attractions: Zip-lining, Forest walks and Bird watching. </p>
+              <div class="tour-foot">
+                <!--<span class="price">From <strong>[PRICE]</strong></span>-->
+                <a href="contact.html" class="btn btn-dark btn-sm">Enquire</a>
+              </div>
+            </div>
+          </article>
+          <article class="tour" data-dest="d2" data-type="a">
+            <div class="photo tour-photo t2" role="img" aria-label="martyres" style="background-image:url('images/martyres.png');background-position:center"></div>
+            <div class="tour-body">
+              <p class="meta"> 3 DAYS &middot; Namugongo, Wakiso District.  &middot; Group No. 60 </p>
+              <h3> Uganda Martyrs Pilgrimage. </h3>
+              <p class="muted"> Attractions: Uganda Martyrs Shirine and religious Heritage site. </p>
+              <div class="tour-foot">
+                <!--<span class="price">From <strong>[PRICE]</strong></span>-->
+                <a href="contact.html" class="btn btn-dark btn-sm">Enquire</a>
+              </div>
+            </div>
+          </article>
+          <article class="tour" data-dest="d2" data-type="a">
+            <div class="photo tour-photo t2" role="img" aria-label="Mt. elgon" style="background-image:url('images/mt\ elgon.png');background-position:center"></div>
+            <div class="tour-body">
+              <p class="meta"> 4 DAYS &middot; Mount Elgon, Kapchorwa, Eastern Uganda.  &middot; Group No. 60 </p>
+              <h3> Mount Elgon Package. </h3>
+              <p class="muted"> Attractions: Mount Elgon mountain hiking, Sipi Falls visit, Scenic Sightseeing, Coffee tours and Nature walks. </p>
+              <div class="tour-foot">
+                <!--<span class="price">From <strong>[PRICE]</strong></span>-->
+                <a href="contact.html" class="btn btn-dark btn-sm">Enquire</a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <p class="empty" id="tour-empty">No tours match those filters yet. <a href="contact.html" class="text-link">Ask us for a custom trip</a>.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta-band">
+          <h2>Want something different?</h2>
+          <p>We build private and tailor-made itineraries around your dates, pace and budget.</p>
+          <div class="btn-row">
+            <a href="contact.html" class="btn btn-accent">Request a custom trip</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="brand">Athens Global Prime Tour and Travels</span>
+          <p>We serve to satisfy Our customers. Registered in Uganda, URSB No. 80048145683755.</p>
+        </div>
+        <div class="footer-col">
+          <span class="footer-title">Explore</span>
+          <a href="destinations.html">Destinations</a>
+          
+          <a href="index.html#reviews">Reviews</a>
+        </div>
+        <div class="footer-col">
+          <span class="footer-title">Company</span>
+          <a href="about.html">About us</a>
+          <a href="contact.html#faq">FAQ</a>
+          <a href="contact.html">Contact</a>
+          <a href="gallery.html">Gallery</a>
+        </div>
+        <div class="footer-col wide">
+          <span class="footer-title">Contact</span>
+          <span><a href="mailto:athensglobaltourandtravels@gmail.com">athensglobaltourandtravels@gmail.com</a></span>
+          <span><a href="tel:+256768913348">+256 768 913 348</a></span>
+          <span>Kampala</span>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="year">2026</span> Athens Global Prime Tour and Travels. All rights reserved.</span>
+        <span class="footer-legal"><a href="policies.html#privacy">Privacy</a><a href="policies.html#terms">Terms</a><a href="policies.html#cancellation">Cancellation policy</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script type="module" src="js/auth.js"></script>
+</body>
+</html>

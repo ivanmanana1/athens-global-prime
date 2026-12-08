@@ -1,0 +1,43 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // An admin is anyone with a document in the "admins" collection
+    // whose ID is their user ID. You add these by hand in the Firebase console.
+    function isAdmin() {
+      return request.auth != null &&
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid));
+    }
+
+    match /admins/{id} {
+      allow read: if request.auth != null && request.auth.uid == id;
+      allow write: if false;
+    }
+
+    match /enquiries/{id} {
+      // Anyone can send an enquiry. A logged-in user can only attach their own ID.
+      allow create: if request.resource.data.keys().hasOnly(
+            ['uid', 'name', 'email', 'phone', 'message', 'status', 'createdAt'])
+        && (request.resource.data.uid == null ||
+            (request.auth != null && request.resource.data.uid == request.auth.uid))
+        && request.resource.data.status == 'new'
+        && request.resource.data.createdAt == request.time
+        && request.resource.data.name is string
+        && request.resource.data.name.size() <= 200
+        && request.resource.data.email is string
+        && request.resource.data.email.size() <= 320
+        && request.resource.data.phone is string
+        && request.resource.data.phone.size() <= 50
+        && request.resource.data.message is string
+        && request.resource.data.message.size() <= 3000;
+
+      // Customers see only their own enquiries. Admins see all.
+      allow read: if request.auth != null &&
+        (resource.data.uid == request.auth.uid || isAdmin());
+
+      // Only admins can change the status. Nobody can delete from the website.
+      allow update: if isAdmin();
+      allow delete: if false;
+    }
+  }
+}
